@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .DS_Store
 .vscode/
+*.pkl
+*.egg-info/
+dist/
+build/
